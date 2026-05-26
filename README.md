@@ -1,16 +1,65 @@
-## Hi there 👋
+```
+╔══════════════════════════════════════════════════════════╗
+║  pablo@dev:~$ whoami                                     ║
+╚══════════════════════════════════════════════════════════╝
+```
 
-<!--
-**pescobarg/pescobarg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Dev. I migrate legacy systems, containerize things,  
+and make CI/CD pipelines that actually work.  
+Based in Bogotá, Colombia 🇨🇴
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `$ cat stack.json`
+
+```json
+{
+  "languages": ["Python", "Java", "JavaScript", "Kotlin"],
+  "frameworks": ["Django", "Spring Boot", "Angular"],
+  "devops": {
+    "containers": ["Docker"],
+    "orchestration": ["OpenShift", "Helm"],
+    "ci_cd": ["Jenkins"],
+    "deployment": ["PaaS cloud"]
+  },
+  "currently_learning": ["Github Actions"]
+}
+```
+
+---
+
+### `$ ls -la ./interests`
+
+```
+drwxr-xr-x  backend-architecture/
+drwxr-xr-x  cloud-migrations/
+drwxr-xr-x  devops-workflows/
+drwxr-xr-x  android-dev/
+-rw-r--r--  clean-code.md
+-rw-r--r--  legacy-rescue.md
+```
+
+---
+
+### `$ git log --oneline --all`
+
+```
+things I've shipped:
+→ Django cloud migrations, stabilized for 200+ users
+→ CI/CD pipelines with Jenkins + Helm on OpenShift
+→ Dockerized legacy tools for PaaS deployment
+→ Native Android app (Kotlin) built from scratch
+```
+
+---
+
+### `$ ping pablo`
+
+```bash
+github →  github.com/pescobarg
+lang   →  es_CO | en_US (B2+)
+```
+
+```
+pablo@dev:~$ █
+```
