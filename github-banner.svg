@@ -1,0 +1,138 @@
+<svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <linearGradient id="nameg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D9E75"/>
+      <stop offset="50%" stop-color="#378ADD"/>
+      <stop offset="100%" stop-color="#D4537E"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D9E75"/>
+      <stop offset="100%" stop-color="#9FE1CB"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#378ADD"/>
+      <stop offset="100%" stop-color="#B5D4F4"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4537E"/>
+      <stop offset="100%" stop-color="#F4C0D1"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF9F27"/>
+      <stop offset="100%" stop-color="#FAC775"/>
+    </linearGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Syne:wght@700;800&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="520" rx="16" fill="#0d1117"/>
+
+  <!-- Subtle grid dots -->
+  <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.04"/>
+  </pattern>
+  <rect width="800" height="520" rx="16" fill="url(#dots)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="800" height="4" rx="2" fill="url(#nameg)"/>
+
+  <!-- === HERO === -->
+  <text x="48" y="72" font-family="'Syne', 'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="url(#nameg)">Hey, soy @yourname 👋</text>
+  <text x="50" y="98" font-family="'JetBrains Mono', monospace" font-size="13" fill="#8b949e">Backend Engineer · DevOps · Infrastructure Nerd</text>
+
+  <!-- Cursor blink line -->
+  <rect x="50" y="108" width="32" height="2" rx="1" fill="#1D9E75" opacity="0.6"/>
+
+  <!-- === BADGES === -->
+  <!-- Docker -->
+  <rect x="50" y="128" width="82" height="26" rx="13" fill="#0F6E56"/>
+  <text x="91" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#9FE1CB" text-anchor="middle">🐳 Docker</text>
+
+  <!-- Kubernetes -->
+  <rect x="140" y="128" width="104" height="26" rx="13" fill="#185FA5"/>
+  <text x="192" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#B5D4F4" text-anchor="middle">☸️ Kubernetes</text>
+
+  <!-- Terraform -->
+  <rect x="252" y="128" width="96" height="26" rx="13" fill="#854F0B"/>
+  <text x="300" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#FAC775" text-anchor="middle">⚡ Terraform</text>
+
+  <!-- AWS -->
+  <rect x="356" y="128" width="68" height="26" rx="13" fill="#993C1D"/>
+  <text x="390" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#F0997B" text-anchor="middle">🔥 AWS</text>
+
+  <!-- CI/CD -->
+  <rect x="432" y="128" width="72" height="26" rx="13" fill="#993556"/>
+  <text x="468" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#ED93B1" text-anchor="middle">🛠️ CI/CD</text>
+
+  <!-- Python -->
+  <rect x="512" y="128" width="76" height="26" rx="13" fill="#3B6D11"/>
+  <text x="550" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#C0DD97" text-anchor="middle">🐍 Python</text>
+
+  <!-- Go -->
+  <rect x="596" y="128" width="58" height="26" rx="13" fill="#085041"/>
+  <text x="625" y="145" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#9FE1CB" text-anchor="middle">🦫 Go</text>
+
+  <!-- === DIVIDER === -->
+  <line x1="48" y1="174" x2="752" y2="174" stroke="#21262d" stroke-width="1"/>
+
+  <!-- === STATS === -->
+  <text x="50" y="196" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#484f58" letter-spacing="2">GITHUB STATS</text>
+
+  <!-- Stat card 1 -->
+  <rect x="50" y="206" width="210" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="70" y="238" font-family="'Syne', 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#e6edf3">47</text>
+  <text x="70" y="258" font-family="'JetBrains Mono', monospace" font-size="11" fill="#8b949e">repos públicos</text>
+
+  <!-- Stat card 2 -->
+  <rect x="274" y="206" width="210" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="294" y="238" font-family="'Syne', 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#e6edf3">1.2k</text>
+  <text x="294" y="258" font-family="'JetBrains Mono', monospace" font-size="11" fill="#8b949e">commits este año</text>
+
+  <!-- Stat card 3 -->
+  <rect x="498" y="206" width="210" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="518" y="238" font-family="'Syne', 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#e6edf3">98%</text>
+  <text x="518" y="258" font-family="'JetBrains Mono', monospace" font-size="11" fill="#8b949e">uptime pipelines</text>
+
+  <!-- === DIVIDER === -->
+  <line x1="48" y1="296" x2="752" y2="296" stroke="#21262d" stroke-width="1"/>
+
+  <!-- === STACK === -->
+  <text x="50" y="318" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#484f58" letter-spacing="2">STACK PRINCIPAL</text>
+
+  <!-- Stack card 1: Backend -->
+  <rect x="50" y="328" width="336" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="70" y="350" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#8b949e">BACKEND</text>
+  <text x="70" y="368" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e6edf3">Python · Go · FastAPI · gRPC</text>
+  <rect x="70" y="378" width="252" height="6" rx="3" fill="#21262d"/>
+  <rect x="70" y="378" width="232" height="6" rx="3" fill="url(#bar1)"/>
+
+  <!-- Stack card 2: Infra -->
+  <rect x="398" y="328" width="336" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="418" y="350" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#8b949e">INFRA / CLOUD</text>
+  <text x="418" y="368" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e6edf3">AWS · GCP · Terraform · Ansible</text>
+  <rect x="418" y="378" width="252" height="6" rx="3" fill="#21262d"/>
+  <rect x="418" y="378" width="214" height="6" rx="3" fill="url(#bar2)"/>
+
+  <!-- Stack card 3: Containers -->
+  <rect x="50" y="410" width="336" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="70" y="432" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#8b949e">CONTAINERS</text>
+  <text x="70" y="450" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e6edf3">Docker · Kubernetes · Helm</text>
+  <rect x="70" y="460" width="252" height="6" rx="3" fill="#21262d"/>
+  <rect x="70" y="460" width="221" height="6" rx="3" fill="url(#bar3)"/>
+
+  <!-- Stack card 4: CI/CD -->
+  <rect x="398" y="410" width="336" height="72" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="418" y="432" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#8b949e">CI / CD</text>
+  <text x="418" y="450" font-family="'JetBrains Mono', monospace" font-size="12" fill="#e6edf3">GitHub Actions · ArgoCD · Jenkins</text>
+  <rect x="418" y="460" width="252" height="6" rx="3" fill="#21262d"/>
+  <rect x="418" y="460" width="201" height="6" rx="3" fill="url(#bar4)"/>
+
+  <!-- === FOOTER QUOTE === -->
+  <text x="50" y="506" font-family="'JetBrains Mono', monospace" font-size="12" fill="#1D9E75">▶</text>
+  <text x="66" y="506" font-family="'JetBrains Mono', monospace" font-size="12" fill="#484f58">"If it's not in Git, it doesn't exist."</text>
+
+  <!-- Bottom accent -->
+  <rect x="0" y="516" width="800" height="4" rx="2" fill="url(#nameg)"/>
+</svg>
